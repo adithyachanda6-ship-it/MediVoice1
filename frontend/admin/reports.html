@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports · MediVoice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container"><h1>Reports</h1><div class="grid cards3">
+<div class="card"><h2>Complaints by status</h2><div id="byStatus"></div></div><div class="card"><h2>Complaints by department</h2><div id="byDept"></div></div></div>
+<h2 style="margin-top:1.5rem">Ratings by department</h2><div class="table-wrap"><table><thead><tr><th>Department</th><th>Average</th><th>Responses</th></tr></thead><tbody id="ratings"></tbody></table></div></main>
+<script src="/js/api.js"></script><script src="/js/admin.js"></script>
+<script>initAdminReports();</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My dashboard · MediVoice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container"><h1>My complaints</h1><div class="grid kpis" id="kpis"></div>
+<p><a class="btn" href="/patient/complaint.html">Submit a complaint</a></p>
+<div class="table-wrap"><table><thead><tr><th>Tracking ID</th><th>Subject</th><th>Status</th><th>Submitted</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></main>
+<script src="/js/api.js"></script><script src="/js/patient.js"></script>
+<script>initPatientDashboard();</script>
+</body>
+</html>

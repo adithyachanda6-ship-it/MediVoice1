@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff queue · MediVoice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container"><h1>Complaints assigned to me</h1>
+<div class="table-wrap"><table><thead><tr><th>Tracking ID</th><th>Subject</th><th>Status</th><th>Submitted</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<dialog id="detail" aria-label="Complaint details"></dialog></main>
+<script src="/js/api.js"></script><script src="/js/admin.js"></script>
+<script>initStaffDashboard();</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit complaint · MediVoice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container narrow"><div class="card"><h1>Submit a complaint</h1><p class="msg error" id="msg" role="alert" hidden></p>
+<form id="complaintForm" novalidate>
+<label for="category">Category</label><select id="category" name="category" required><option value="">Choose…</option></select><span class="field-error" data-error-for="category"></span>
+<label for="departmentId">Department</label><select id="departmentId" name="departmentId"><option value="">Not sure / general</option></select>
+<label for="subject">Subject</label><input id="subject" name="subject" type="text" required maxlength="150"><span class="field-error" data-error-for="subject"></span>
+<label for="description">Description</label><textarea id="description" name="description" required maxlength="5000"></textarea><span class="field-error" data-error-for="description"></span>
+<p class="muted">Please do not include medical record numbers or other sensitive identifiers.</p>
+<button class="btn" type="submit">Submit complaint</button></form></div>
+<div class="msg success" id="result" hidden></div></main>
+<script src="/js/api.js"></script><script src="/js/patient.js"></script>
+<script>initComplaintForm();</script>
+</body>
+</html>

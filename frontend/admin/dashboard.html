@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard · MediVoice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav"></div>
+<main class="container"><h1>Dashboard</h1><div class="grid kpis" id="kpis"></div>
+<div class="grid cards3"><div class="card"><h2>By status</h2><div id="byStatus"></div></div><div class="card"><h2>By department</h2><div id="byDept"></div></div></div>
+<p style="margin-top:1rem"><a class="btn" href="/admin/complaints.html">Manage complaints</a></p></main>
+<script src="/js/api.js"></script><script src="/js/admin.js"></script>
+<script>initAdminDashboard();</script>
+</body>
+</html>
